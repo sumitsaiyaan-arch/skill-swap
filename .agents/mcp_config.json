@@ -1,0 +1,22 @@
+{
+  "mcpServers": {
+    "shadcn": {
+      "$typeName": "exa.cascade_plugins_pb.CascadePluginCommandTemplate",
+      "command": "npx",
+      "args": [
+        "-y",
+        "shadcn@latest",
+        "mcp"
+      ],
+      "env": {}
+    },
+    "21st": {
+      "serverUrl": "https://21st.dev/api/mcp",
+      "url": "https://21st.dev/api/mcp",
+      "headers": {
+        "x-api-key": "21st_sk_b1a6c546b96b15866a5df265fade0612c7e1a497dfacc91f3ff1990db085cf49",
+        "Authorization": "Bearer 21st_sk_b1a6c546b96b15866a5df265fade0612c7e1a497dfacc91f3ff1990db085cf49"
+      }
+    }
+  }
+}

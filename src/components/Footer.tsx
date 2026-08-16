@@ -18,7 +18,7 @@ export const Footer: React.FC = () => {
             </div>
             
             <p className="mt-4 max-w-sm text-sm text-zinc-600 leading-relaxed font-normal">
-              A safe, student-run skill exchange platform. Teach what you know, learn what you don't — backed by video-only calls and guardian verification.
+              A safe, student-run skill exchange platform. Teach what you know, learn what you don&apos;t — backed by video-only calls and guardian verification.
             </p>
           </div>
 

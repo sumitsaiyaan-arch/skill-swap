@@ -37,7 +37,7 @@ class FuturisticAudioEngine {
 
       osc.start()
       osc.stop(this.ctx.currentTime + duration)
-    } catch (e) {
+    } catch (_e) {
       // Ignore audio restriction errors
     }
   }

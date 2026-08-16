@@ -8,6 +8,7 @@ import { LiveTeacherShowroom } from './components/LiveTeacherShowroom'
 import { TrustGlassGrid } from './components/TrustGlassGrid'
 import { FaqSection } from './components/FaqSection'
 import { Footer } from './components/Footer'
+import { StudentReviews } from './components/StudentReviews'
 import { SignupModal } from './components/SignupModal'
 import { VideoCallModal } from './components/VideoCallModal'
 
@@ -23,7 +24,7 @@ export function App() {
   }
 
   return (
-    <div className="bg-white text-zinc-900 min-h-screen font-sans selection:bg-zinc-900 selection:text-white">
+    <div className="bg-[var(--canvas-bg)] text-[var(--ink-primary)] min-h-screen font-sans selection:bg-[var(--ink-primary)] selection:text-[var(--canvas-bg)]">
       
       {/* Navigation Bar */}
       <Navbar
@@ -36,7 +37,7 @@ export function App() {
       <HeroSection
         onOpenSignup={() => setIsSignupOpen(true)}
         onOpenVideoDemo={() => setIsVideoDemoOpen(true)}
-        onExploreTeachers={() => scrollToSection('showroom')}
+
       />
 
       {/* 01 / 02 / 03 How it Works */}
@@ -61,6 +62,9 @@ export function App() {
 
       {/* FAQ Accordion Section */}
       <FaqSection />
+
+      {/* Student Testimonials */}
+      <StudentReviews />
 
       {/* Footer */}
       <Footer />
